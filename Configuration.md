@@ -1,3 +1,5 @@
+## Configuring the Autodocs Service
+
 Autodocs expects an `autodocs` entry in the main app configuration, with a few required settings:
 
 - `templates_dir`: where to find .tpl files that may be used as page templates. The use of templates is not mandatory, but it can be helpful to facilitate content layout updates without having to change page classes.
