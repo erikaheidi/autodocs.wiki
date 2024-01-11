@@ -7,3 +7,5 @@ Autodocs was built to be combined with a [Minicli](https://docs.minicli.dev) app
 ## Requirements
 
 - PHP >= 8.2
+- Composer
+- ext-json
