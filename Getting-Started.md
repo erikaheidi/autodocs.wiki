@@ -13,4 +13,4 @@ Autodocs was designed to be used as a service within [Minicli](https://docs.mini
 composer require erikaheidi/autodocs
 ```
 
-Next, you should [configure Autodocs](). The recommended way to do so is by creating an `autodocs.php` configuration file in the `config` folder of your Minicli app. Check the page on Configuring Autodocs for more details on the required options and what they mean.
+Next, you should [configure Autodocs](https://github.com/erikaheidi/autodocs/wiki/Configuration). The recommended way to do so is by creating an `autodocs.php` configuration file in the `config` folder of your Minicli app. Check the page on Configuring Autodocs for more details on the required options and what they mean.
