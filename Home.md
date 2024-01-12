@@ -9,3 +9,7 @@ Autodocs was built to be combined with a [Minicli](https://docs.minicli.dev) app
 - PHP >= 8.2
 - Composer
 - ext-json
+
+## Demo
+
+A demo implementation that generates JSON-based README files is available in this repo: https://github.com/erikaheidi/autodocs-demo
