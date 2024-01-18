@@ -10,6 +10,8 @@ Autodocs was built to be combined with a [Minicli](https://docs.minicli.dev) app
 - Composer
 - ext-json
 
+For a detailed guide on how to implement an Autodocs application, check the tutorial on DEV: [Creating an Automated Documentation Pipeline in PHP with Autodocs and GitHub Actions](https://dev.to/erikaheidi/creating-an-automated-documentation-pipeline-in-php-with-autodocs-and-github-actions-1464). It covers everything from bootstrapping a new Minicli app and configuring it with Autodocs, creating a custom documentation page, setting up a JSON data source, and setting up a custom layout for a README page. The tutorial also covers how to create a GitHub Actions workflow to run this application and create a pull request when there are changes in the generated docs.
+
 ## Demo
 
 A demo implementation that generates JSON-based README files is available in this repo: https://github.com/erikaheidi/autodocs-demo
